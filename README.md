@@ -12,7 +12,7 @@
 
 ![108 free browser tools](https://img.shields.io/badge/108-Free_Browser_Tools-E30613?style=flat-square)
 ![10 live products](https://img.shields.io/badge/10-Live_Products-111827?style=flat-square)
-![133 repos total](https://img.shields.io/badge/133-Repos_Total-E30613?style=flat-square)
+![181 repos total](https://img.shields.io/badge/181-Repos_Total-E30613?style=flat-square)
 ![Pakistan](https://img.shields.io/badge/Pakistan-111827?style=flat-square)
 ![FAK LABS since Oct 2024](https://img.shields.io/badge/FAK_LABS-Since_Oct_2024-E30613?style=flat-square)
 
@@ -28,16 +28,23 @@
 | **0** | demos that never shipped — every flagship below has a live link |
 | **108** | free browser tools on FAK LAB |
 | **10** | live products you can try below |
-| **133** | repositories in total — 126 private, 7 public (counted, not listed; verified 2026-11-22) |
+| **181** | repositories in total — 166 private, 15 public (counted, not listed; verified 2026-12-27) |
+| **6,266** | contributions in the last year (GitHub-reported, Dec 2026) |
+| **4,135** | commits in December 2026 alone, across 35 repositories (GitHub-reported) |
 
 ## GitHub Analytics
 
 Private by design — my code is too valuable to give away raw just to showcase it. Use the real projects instead. These analytics count that private work, without showing a single line of code.
 
-<p align="center">
-  <img src="https://fak-github-stats.pages.dev/api/?username=faizanahmadkhichi&show_icons=true&count_private=true&hide=stars,prs,issues,contribs&hide_rank=true&bg_color=ffffff&title_color=e30613&text_color=111111&icon_color=e30613&border_color=d9d9d9" alt="Faizan Ahmad Khichi's GitHub stats — private repositories counted" />
-  <img src="https://fak-github-stats.pages.dev/api/top-langs/?username=faizanahmadkhichi&count_private=true&layout=compact&langs_count=12&bg_color=ffffff&title_color=e30613&text_color=111111&border_color=d9d9d9&v=patch1" alt="Faizan Ahmad Khichi's most used languages — private repositories counted" />
-</p>
+| Metric | Count |
+| --- | --- |
+| Repositories | **181** total — 166 private, 15 public |
+| Contributions (last year) | **6,266** (GitHub-reported) |
+| Commits in December 2026 | **4,135** across 35 repositories (GitHub-reported) |
+| Repositories created in December 2026 | **29** (GitHub-reported) |
+| Followers | **20** |
+
+<sub>Static verified numbers (2026-12-27) — no rate-limited third-party stats cards.</sub>
 
 ## About me
 
@@ -56,23 +63,21 @@ I'm Faizan Ahmad Khichi, a software developer, AI engineer, and security researc
 
 ## FAK BOT — WhatsApp, supercharged
 
-[FAK BOT](https://faklabbot.fakcloud.tech/) saves view-once photos, recovers deleted messages, replies with AI, and downloads from YouTube, TikTok and Instagram — right inside WhatsApp. Free, with no ads and no tracking. It is not a WhatsApp mod, and it pairs with a QR code or pairing code — nothing to install on a server, and your data stays in your own private vault.
+FAK BOT saves view-once photos, recovers deleted messages, replies with AI, and downloads from YouTube, TikTok and Instagram — right inside WhatsApp. Free, with no ads and no tracking. It is not a WhatsApp mod, and it pairs with a QR code or pairing code — nothing to install on a server, and your data stays in your own private vault.
 
 <img src="assets/fak-bot-benefits.svg" alt="FAK BOT benefits: view-once saver, anti-delete and anti-edit, AI auto-reply, media downloaders, Sales Assistant, 550+ commands" width="100%" />
 
 Plus: AI companions Aliza, Zayn or a Custom persona with memory and natural timing, a Status Studio that catches statuses live, a swipeable product menu, and a Keep Running screen that keeps it alive 24/7. Current version v6.245, 550+ commands, with its SHA-256 published on the download page.
 
-[Download FAK BOT →](https://faklabbot.fakcloud.tech/download) · [Pair it →](https://pair.fakcloud.tech/)
 
 ## FAK Cloud Engine — how a business benefits
 
-[FAK Cloud Engine](https://engine.fakcloud.tech/) is the no-code hosting and AI website builder behind FAK Cloud. A local business does not buy features — it gets customers, without an agency bill, servers, or waiting months.
+FAK Cloud Engine is the no-code hosting and AI website builder behind FAK Cloud. A local business does not buy features — it gets customers, without an agency bill, servers, or waiting months.
 
 <img src="assets/fak-cloud-benefits.svg" alt="FAK Cloud Engine benefits: live today with no code, templates that fit, AI assistant 24/7, automatic SEO, one-click hosting, edit anytime" width="100%" />
 
 Plus: a Telegram bot builder (shop, seller, support and AI chat templates, hosted for you, no server to manage), and pricing that starts free — $0, then $12/month Starter or $29/month Business only when it pays. For plumbers, salons, clinics, restaurants, schools, freelancers and agencies.
 
-[Try FAK Cloud Engine →](https://engine.fakcloud.tech/)
 
 ## Open APIs
 
@@ -127,13 +132,26 @@ Source code for production systems remains private, but these public briefs docu
 - [AllDL — designing a resilient multi-provider media workflow](case-studies/alldl.md)
 - [Poster Maker Pro — creating a responsive browser design workspace](case-studies/poster-maker-pro.md)
 
+## Recent work — December 2026
+
+Private by design, tested live with exact evidence in each repo's docs:
+
+| Project | What it does |
+| --- | --- |
+| **moviebox** | MovieBox API server — search, detail, episodes, stream/download, subtitles; preview-flag detection, H5 cookie session, region-aware failover |
+| **facebook.mjs** | Standalone local Facebook downloader — reels, watch, share links and stories (with your own cookies), HD/SD/DASH, download + mux |
+| **bilibili-all** | Single-file Bilibili client, 216 endpoints — search, streams, download, danmaku, QR login incl. overseas-account fix, Media3 CDN 403 rules documented |
+| **goodls** | Google Drive downloader CLI — view-only reconstruction, native Docs/Sheets/Slides export, parallel listing, resume, dry-run, cookies |
+| **pinterest** | Pinterest API — story-pin HLS/CMAF download + mux, 30 endpoints tested |
+| **makkitv** | Turkish dramas (Urdu subtitles) API/CLI — series episodes, search, stream extraction, download |
+| **youtube-captions** | Zero-dependency YouTube captions CLI/gateway — tracks, transcripts, txt/srt/vtt/json |
+
 ## Featured products — try them live
 
 | Product | What it does | Try it |
 | --- | --- | --- |
 | **FAK LAB** | Security, OSINT, developer, image, document and everyday browser tools | [Open platform →](https://faizankhichi.me/) |
 | **FAK LAB MUSIC** | Cloud-powered music discovery and streaming | [Listen now →](https://music.faizankhichi.me/) |
-| **Islamic Portal** | Quran, Hadith, prayer times, duas and daily resources | [Visit portal →](https://quran.fakcloud.tech/) |
 | **Poster Maker Pro** | A browser-based visual design and poster workspace | [Start designing →](https://faizankhichi.me/poster/) |
 | **AllDL** | Public-media download workflows across supported platforms | [Open AllDL →](https://alldl.faizankhichi.me/) |
 
@@ -147,14 +165,9 @@ flowchart LR
     B --> C["Voice + chat"]
     C --> D["Hand gestures"]
     D --> E["System control"]
-    style A fill:#0D1117,stroke:#E30613,color:#fff
-    style B fill:#0D1117,stroke:#E30613,color:#fff
-    style C fill:#0D1117,stroke:#E30613,color:#fff
-    style D fill:#0D1117,stroke:#E30613,color:#fff
-    style E fill:#0D1117,stroke:#E30613,color:#fff
 ```
 
-Also live from FAK LABS: Passport Photo Maker (AI passport photos, 300-DPI export and print sheets), STL Maker (image-to-3D-printable relief), [Sound Effects](https://sounds-effects.fakcloud.tech/) (free sound effects library), — full list on the [portfolio](https://portfolio.faizankhichi.me/).
+Also live from FAK LABS: Passport Photo Maker (AI passport photos, 300-DPI export and print sheets), STL Maker (image-to-3D-printable relief), — full list on the [portfolio](https://portfolio.faizankhichi.me/).
 
 Selected client work in the same period — portfolio upgrades for SEO, proper hosting, and custom domains — is kept off this profile by name, by design: the work speaks, the client list does not.
 
@@ -189,11 +202,6 @@ flowchart LR
     C --> D["Operate"]
     D --> E["Improve"]
     E -.feedback.-> B
-    style A fill:#0D1117,stroke:#E30613,color:#fff
-    style B fill:#0D1117,stroke:#E30613,color:#fff
-    style C fill:#0D1117,stroke:#E30613,color:#fff
-    style D fill:#0D1117,stroke:#E30613,color:#fff
-    style E fill:#0D1117,stroke:#E30613,color:#fff
 ```
 
 - Build assets, not just hours: products and APIs that keep working for users after they ship
